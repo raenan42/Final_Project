@@ -1,0 +1,201 @@
+body {
+    background-color:rgb(23, 33, 109);
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    display: grid;
+    grid-template-areas: 
+        "title title"
+        "everything-else everything-else"
+        "footer footer"
+}
+
+.header-box {
+    grid-area: title;
+    display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    background-color:rgb(233, 219, 188);
+        border-bottom: 2px;
+        border-bottom-style: dashed;
+        border-color:rgb(32, 20, 3);
+        border-radius: 5px;
+}
+
+.title-text {
+    font-family: "Abril Fatface", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 70px;
+    color:rgb(32, 20, 3);
+    margin: 0px;
+    margin-top: 30px;
+}
+
+.description-text {
+    width: 60%;
+    text-align: center;
+    font-size: 20px;
+    color:rgb(76, 53, 21);
+}
+
+.everything-else {
+    grid-area: everything-else;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#line-chart {
+    overflow-x: auto;
+    height: auto;
+    width: auto;
+    margin: 40px;
+    background-image: url("bg-images/chart-ocean.png");
+    background-size: cover;
+    border-radius: 20px;
+    border-color:aliceblue;
+    border-width: 5px;
+    border-style: solid;
+}
+
+.island-section {
+    height: 800px;
+    width: auto;
+    margin: 40px;
+    overflow-y: auto;
+    background-image: url("bg-images/chart-ocean2.png");
+    background-size:contain;
+    background-repeat: repeat;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    border-color:aliceblue;
+    border-width: 5px;
+    border-style: solid;
+    background-repeat: repeat;
+}
+
+.island-description {
+    margin-top: 100px;
+    height: 200px;
+    width: 500px;
+    border-top: 5px;
+    border-right: 2px;
+    border-left: 2px;
+    border-bottom: 5px;
+    background-color:aliceblue;
+    border-width: 5px;
+    border-color: rgb(19, 19, 76);
+    color: rgb(19, 19, 76);
+    border-radius: 10px;
+    border-style: solid;
+    display: flex;
+    align-self:center;
+}
+
+.island-description-text {
+    align-self: center;
+    justify-self: center;
+    text-align: center;
+    padding: 30px;
+    font-size: 20px;
+}
+
+.island-number {
+  font-size: 25px;
+  color: rgb(62, 115, 40);
+  margin-top: 300px;
+  margin-left: 250px;
+  margin-right: 250px;
+  margin-bottom: 200px;
+  background-image: url(https://png.pngtree.com/png-vector/20220713/ourmid/pngtree-summer-island-png-design-png-image_5939582.png);
+  background-size: cover;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.left-position {
+  justify-self: baseline;
+}
+
+.center-position {
+  justify-self: center;
+}
+
+.right-position {
+  justify-self: end;
+}
+
+.island1 {
+    background-image: url(bg-images/islands/island1.png);
+    background-size:cover;
+}
+
+.island2 {
+    background-image: url(bg-images/islands/island2.png);
+    background-size:cover;
+}
+
+.island3 {
+    background-image: url(bg-images/islands/island3.png);
+    background-size:cover;
+}
+
+.island4 {
+    background-image: url(bg-images/islands/island4.png);
+    background-size:cover;
+}
+
+
+
+
+
+
+
+
+
+
+.footer-box {
+    grid-area: footer;
+    display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+    background-color:rgb(233, 219, 188);
+        border-top: 2px;
+        border-top-style: dashed;
+        border-color:rgb(32, 20, 3);
+        border-radius: 5px;
+}
+
+.footer-thanks {
+     font-size: 40px;
+        font-family: "Abril Fatface", serif;
+        font-weight: 400;
+        font-style: normal;
+        color:rgb(32, 20, 3);
+        padding: 20px;
+        margin: 0px;
+}
+.footer-text {
+    font-size: 20px;
+    color:rgb(76, 53, 21);
+}
+
+
+
+/* One Piece Going Merry - https://www.cursors-4u.com/cursor/one-piece-going-merry */
+* {
+  cursor: url('https://cdn.cursors-4u.net/css-previews/one-piece-going-merry-a044e2e9-css.webp') 0 0, auto !important;
+}
+/* End www.Cursors-4U.com Code */
